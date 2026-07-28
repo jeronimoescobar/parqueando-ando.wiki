@@ -1,10 +1,16 @@
-1. User registration (C)
+**1. User registration (C)**
+
 The Parqueando Ando system COULD allow users to create an account by providing the required registration information.
-2. User login (C)
+
+
+**2. User login (C)**
+
 The Parqueando Ando system COULD allow registered users to log in using their credentials.
-3. User profile (C)
+
+
+**3. User profile (C)**
 The Parqueando Ando system COULD allow registered users to view and update their profile information.
-4. Parking lot list (M)
+**4. Parking lot list (M)**
 The Parqueando Ando system MUST display a list of all available EAFIT parking lots.
 5. Real-time parking availability (M)
 The Parqueando Ando system MUST provide users with real-time information about parking availability at each parking lot.
