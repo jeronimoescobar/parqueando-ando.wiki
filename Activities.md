@@ -105,7 +105,7 @@ The Parqueando Ando system COULD integrate with a REST API to obtain parking ava
 The Parqueando Ando system COULD authenticate registered users securely before providing access to protected features.
 
 
-
+## Requirements Specification (Using template)
 
 | ID | Functional Requirement |
 |----|-------------------------|
