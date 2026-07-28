@@ -8,5 +8,4 @@
 |David zapata| Reviewed the project requirements, participated in team discussions, and helped understand the project scope and Deliverable 1 expectations. | No major blockers so far. I am still becoming familiar with some project details and tools. | Continue working on Deliverable 1, support the team with assigned tasks, and learn more about the project requirements.
 
 
-|  | | | |
-|  | | | |                     
+              
