@@ -5,5 +5,8 @@
 | Alejandro Cifuentes |Created all the pages needed in the wiki; prioritized 20 requirements using the MoSCoW|Some requirements have constraints. |begin deliverable 1 template|
 | Jeronimo Escobar |Created the repository and adapted some requirements to the appropriate format |None so far |Begin deliverable 1 |
 | Nicolas Moreno | Reviewed and refined the functional requirements, ensuring they followed the required template and remained consistent throughout the project | No major blockers, the team is currently organizing the Sprint 1 workflow | Start working on Deliverable 1|
+|David zapata| Reviewed the project requirements, participated in team discussions, and helped understand the project scope and Deliverable 1 expectations. | No major blockers so far. I am still becoming familiar with some project details and tools. | Continue working on Deliverable 1, support the team with assigned tasks, and learn more about the project requirements.
+
+
 |  | | | |
 |  | | | |                     
