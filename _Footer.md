@@ -1,5 +1,4 @@
 **1. User registration (C)**
-
 The Parqueando Ando system COULD allow users to create an account by providing the required registration information.
 
 
