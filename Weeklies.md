@@ -11,5 +11,5 @@
 
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 | ------- | --------------------------- | --------------------- | --------------------- |
-| Alejandro Cifuentes || | |
+| Alejandro Cifuentes |Initialized the core project structure and base app, Built models and protected views for parking zones| Vehicle-type distinction (car, motorcycle, accessibility) still needs to be implemented, as zones currently track a single status. Additionally, certain requirements were identified as unfeasible given the project constraints |Adjust project requirements and implement vehicle-type differentiation (car, motorcycle, accessibility) per zone |
               
