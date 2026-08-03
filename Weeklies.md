@@ -7,5 +7,9 @@
 | Nicolas Moreno | Reviewed and refined the functional requirements, ensuring they followed the required template and remained consistent throughout the project | No major blockers, the team is currently organizing the Sprint 1 workflow | Start working on Deliverable 1|
 |David zapata| Reviewed the project requirements, participated in team discussions, and helped understand the project scope and Deliverable 1 expectations. | No major blockers so far. I am still becoming familiar with some project details and tools. | Continue working on Deliverable 1, support the team with assigned tasks, and learn more about the project requirements.
 
+## Weekly 3 - 3 Aug 2026
 
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+| ------- | --------------------------- | --------------------- | --------------------- |
+| Alejandro Cifuentes || | |
               
