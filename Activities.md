@@ -145,3 +145,5 @@ The Parqueando Ando system COULD authenticate registered users securely before p
 | FR34 | The Parqueando Ando system shall validate the information submitted in a parking availability report before updating the parking status. |
 | FR35 | The Parqueando Ando system could provide users with the ability to view general information about the university parking facilities. |
 | FR36 | The Parqueando Ando system should provide users with the ability to contact the administrator through the web application. |
+
+## Pitch - Draft Version
