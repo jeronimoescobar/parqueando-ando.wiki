@@ -141,4 +141,17 @@ Parqueando-ando is a web application where anyone who needs to park at EAFIT uni
 #### Integrity Constraints
 
 #### Data Retention
+
+---
+
+## 3. Video
+
+### Video Link
+
+### Participants
+
+### Covered Topics
+
+---
+
 </details>
