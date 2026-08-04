@@ -15,13 +15,13 @@ Parqueando-ando is a web application where anyone who needs to park at EAFIT uni
 
 **Software Interfaces**
 
-Relational Database & ORM Layer: The application uses Django's Object-Relational Mapper to query and update the SQL database engine (SQLite during local development; PostgreSQL is recommended for a future production deployment).
+**Relational Database & ORM Layer:** The application uses Django's Object-Relational Mapper to query and update the SQL database engine (SQLite during local development; PostgreSQL is recommended for a future production deployment).
 
-Template Rendering Engine: Django's internal template processor compiles dynamic server context into structured HTML documents sent directly to the browser.
+**Template Rendering Engine:** Django's internal template processor compiles dynamic server context into structured HTML documents sent directly to the browser.
 
-Client Execution Context: Standard web browsers (Chrome, Safari, Firefox, Edge) process the incoming HTML, CSS, and client-side JavaScript.
+**Client Execution Context:** Standard web browsers (Chrome, Safari, Firefox, Edge) process the incoming HTML, CSS, and client-side JavaScript.
 
-Identity Management: User accounts, password handling, and login sessions are managed via Django's built-in authentication module (django.contrib.auth), using Django's default server-side, signed session cookies.
+**Identity Management:** User accounts, password handling, and login sessions are managed via Django's built-in authentication module (django.contrib.auth), using Django's default server-side, signed session cookies.
 
 **Communications Interfaces** All client-server exchanges use standard HTTP protocols over TCP/IP. Information refreshes only when a user submits a new report or reloads the page. Authentication state is preserved through Django's default signed, server-side session cookies — not client-side encryption.
 
@@ -35,7 +35,7 @@ Identity Management: User accounts, password handling, and login sessions are ma
 
 **Planned Automated Operations:** Periodic maintenance tasks, such as purging outdated report entries, are planned for a future sprint and are not implemented yet.
 
-Site Adaptation Requirements: The app is designed specifically for the Universidad EAFIT campus and does not need to support multiple institutions or sites. (Planned for a future sprint: deployment to a WSGI-compliant hosting environment such as Render, Railway, or PythonAnywhere, with configuration values such as SECRET_KEY, DEBUG, and DATABASE_URL injected via environment variables.
+**Site Adaptation Requirements:** The app is designed specifically for the Universidad EAFIT campus and does not need to support multiple institutions or sites. (Planned for a future sprint: deployment to a WSGI-compliant hosting environment such as Render, Railway, or PythonAnywhere, with configuration values such as SECRET_KEY, DEBUG, and DATABASE_URL injected via environment variables.
 
 ---
 
