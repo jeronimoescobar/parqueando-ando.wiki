@@ -104,6 +104,9 @@ The Parqueando Ando system COULD integrate with a REST API to obtain parking ava
 
 The Parqueando Ando system COULD authenticate registered users securely before providing access to protected features.
 
+**21. External transportation links (S) - New requirement**
+
+The Parqueando Ando system SHOULD provide quick access links to external transportation and carpooling services, allowing users to open platforms such as Uber, DiDi, InDrive, or carpoolservices when parking is unavailable.
 
 ## Requirements Specification (Using template)
 
