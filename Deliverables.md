@@ -4,27 +4,38 @@
 # Deliverable 1 – Parqueando-ando (Project Definition)
 ## 1 Introduction
 ### 1.1 Product perspective
+
 Parqueando-ando is a web application where anyone who needs to park at EAFIT university can be used, including students, faculty, staff and visitors. It serves as a central, collaborative hub where drivers can check and update parking space availability in real time.
 
-#### System Interfaces
+**System Interfaces** The application runs as an isolated software environment. It maintains no external integrations, data feeds, or API connections with Universidad EAFIT institutional systems (such as academic databases like SIA, campus security networks, or automated parking gate barriers). User authentication, report tracking, and zone availability display are handled entirely within the core Django engine and its local relational database.
 
-#### External Systems
+**User Interfaces** The system presents a responsive web interface built with a standard fluid grid layout, adapting to desktop, tablet, and mobile screen sizes alike. Layouts are constructed using Django HTML templates enhanced with Bootstrap 5 styling and lightweight vanilla JavaScript. All user-facing screens, instructions, and error messages are localized in Spanish (es-co). Interactions rely on standard web navigation and form submissions.
 
-#### Internal Systems
+**Hardware Interfaces** Parqueando Ando has zero physical hardware dependencies. The platform does not read data from IoT occupancy sensors, license plate recognition cameras, or physical entrance gates. On the client side, the application only requires an internet-connected device (smartphone, tablet, or computer) equipped with a standard web browser.
 
-#### User Interfaces
+**Software Interfaces**
 
-#### Hardware Interfaces
+Relational Database & ORM Layer: The application uses Django's Object-Relational Mapper to query and update the SQL database engine (SQLite during local development; PostgreSQL is recommended for a future production deployment).
 
-#### Software Interfaces
+Template Rendering Engine: Django's internal template processor compiles dynamic server context into structured HTML documents sent directly to the browser.
 
-#### Communication Interfaces
+Client Execution Context: Standard web browsers (Chrome, Safari, Firefox, Edge) process the incoming HTML, CSS, and client-side JavaScript.
 
-#### Memory
+Identity Management: User accounts, password handling, and login sessions are managed via Django's built-in authentication module (django.contrib.auth), using Django's default server-side, signed session cookies.
 
-#### Operations
+**Communications Interfaces** All client-server exchanges use standard HTTP protocols over TCP/IP. Information refreshes only when a user submits a new report or reloads the page. Authentication state is preserved through Django's default signed, server-side session cookies — not client-side encryption.
 
-#### Site Adaptation Requirements
+**Memory** The application is a lightweight, text-based web system, so its memory footprint is expected to be minimal and consistent with a typical small-scale Django application. 
+
+**Operations**
+
+**User-Driven Operations:** End users interact with the system by sending HTTP requests to specific route handlers (e.g., submitting an availability report via a POST request, or loading the zone overview page via a GET request).
+
+**Current Status Calculation:** The status shown for each parking zone corresponds strictly to the single most recent report submitted for that zone (latest_report()); the system does not aggregate, average, or evaluate multiple reports to compute a status.
+
+**Planned Automated Operations:** Periodic maintenance tasks, such as purging outdated report entries, are planned for a future sprint and are not implemented yet.
+
+Site Adaptation Requirements: The app is designed specifically for the Universidad EAFIT campus and does not need to support multiple institutions or sites. (Planned for a future sprint: deployment to a WSGI-compliant hosting environment such as Render, Railway, or PythonAnywhere, with configuration values such as SECRET_KEY, DEBUG, and DATABASE_URL injected via environment variables.
 
 ---
 
