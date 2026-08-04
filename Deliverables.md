@@ -40,10 +40,15 @@ Parqueando-ando is a web application where anyone who needs to park at EAFIT uni
 ---
 
 ### 1.2 Product Functions
+**Display university parking lots:**The Parqueando Ando system shall display all the university parking lots.
+**Display available parking spaces: **The Parqueando Ando system shall display the reported occupancy status (available, limited, or full) for each parking lot, including an explicit message when full.
+**Display parking lot map:** The Parqueando Ando system shall display the location of each parking lot on a map.
+**Parking full message:** The Parqueando Ando system shall display a message when no parking spaces are available in a parking lot.
+**Display parking occupancy status: **The Parqueando Ando system shall display an estimated occupancy level for each parking lot instead of an exact count.
+**Recommend parking lot:**The Parqueando Ando system shall recommend a parking lot based on its current availability.
+**Display estimated waiting time:**The Parqueando Ando system shall display the estimated waiting time for each parking lot.
+**External transportation link:**The Parqueando Ando system SHOULD provide quick access links to external transportation and carpooling services, allowing users to open platforms such as Uber, DiDi, InDrive, or carpoolservices when parking is unavailable
 
-#### Core Functions
-
-#### Secondary Functions
 
 ---
 
