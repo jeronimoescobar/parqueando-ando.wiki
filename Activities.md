@@ -148,5 +148,6 @@ The Parqueando Ando system SHOULD provide quick access links to external transpo
 | FR34 | The Parqueando Ando system should display a graphical indicator of the estimated occupancy level for each parking lot. |
 | FR35 | The Parqueando Ando system should allow users to filter parking lots by space type. |
 | FR36 | If an administrator is logged in, then the Parqueando Ando system shall allow the administrator to configure the available space types for a parking lot. |
+| FR37 | (NEW) The Parqueando Ando system SHOULD provide quick access links to external transportation and carpooling services, allowing users to open platforms such as Uber, DiDi, InDrive, or carpoolservices when parking is unavailable. |
 
 ## Pitch - Draft Version
