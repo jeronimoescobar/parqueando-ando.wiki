@@ -63,23 +63,7 @@ parking lot, including an explicit message when full.
 
 ### 1.3 User Characteristics
 
-#### Students
-
-#### Technical Skills
-
-#### Needs
-
-#### Visitors
-
-#### Technical Skills
-
-#### Needs
-
-#### Administrators
-
-#### Permissions
-
-#### Responsibilities
+Parqueando Ando is intended for members of the EAFIT University community and visitors who access the system through a standard web browser. The primary users are students, employees, and faculty who regularly travel to the EAFIT campus, as well as external visitors attending meetings, events, or admissions processes. Students are generally familiar with web applications and often access the system from a smartphone while arriving at or leaving campus, making a simple and efficient interface essential. Employees and faculty have varying levels of technical expertise, so the interface emphasizes straightforward navigation, clear labels, and familiar web interactions. Visitors, who may be unfamiliar with the campus layout, benefit from descriptive parking zone names and location information. The system assumes only basic digital literacy, requires internet access and a modern web browser, and follows common accessibility practices, including readable text, sufficient color contrast, and descriptive labels, to support users with mild visual or motor impairments.
 
 ---
 
