@@ -146,11 +146,11 @@ Parqueando-ando is a web application where anyone who needs to park at EAFIT uni
 
 ### 3. Video
 
-### Video Link
+#### Video Link
 
-### Participants
+#### Participants
 
-### Covered Topics
+#### Covered Topics
 
 ---
 
