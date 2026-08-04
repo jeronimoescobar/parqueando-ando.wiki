@@ -151,3 +151,13 @@ The Parqueando Ando system SHOULD provide quick access links to external transpo
 | FR37 | (NEW) The Parqueando Ando system SHOULD provide quick access links to external transportation and carpooling services, allowing users to open platforms such as Uber, DiDi, InDrive, or carpoolservices when parking is unavailable. |
 
 ## Pitch - Draft Version
+
+Encontrar un parqueadero dentro del campus universitario puede convertirse en una experiencia frustrante y sin sentido. Demasiados estudiantes de EAFIT tienen su vehículo, y en hora pico de la universidad muchos deben hacer largas filas para ingresar a los parqueaderos. Para los visitantes, universitarios y demás usuarios beneficiados llegan sin saber si hay espacios disponibles, si podrán entrar rápidamente a la universidad y terminan recorriendo diferentes zonas, generan congestión y pierden tiempo que podrían dedicar a sus clases o actividades o incluso perdiendo sus clases a las cuales debieron llegar a tiempo.
+
+Para responder a esta necesidad nace *Parqueando Ando* desarrollado por Alejandro Cifuentes, David Zapata, Nicolás Moreno y Jerónimo Escobar; Una aplicación web diseñada para mostrar el estado de los parqueaderos del campus en tiempo real. Además de consultar la disponibilidad, los usuarios podrán recibir recomendaciones sobre el mejor parqueadero según su ubicación y nivel de ocupación, visualizar tiempos estimados de espera y acceder a información que les permita tomar mejores decisiones antes de ingresar al campus y ser productivos con su tiempo.
+
+Nuestra propuesta busca optimizar el uso de los espacios de estacionamiento, reducir el tiempo de búsqueda y mejorar la experiencia de movilidad dentro de la universidad. Al ofrecer información centralizada y actualizada, tanto estudiantes como visitantes podrán planificar mejor su llegada, disminuyendo la congestión, el tiempo y estrés empleado, además de aprovechar de forma más eficiente la infraestructura existente.
+
+Actualmente nos encontramos en la etapa de planeación, diseño y fase inicial del desarrollo de la aplicación web donde hemos definido el problema, la propuesta de solución y las funcionalidades principales que tendrá la aplicación (ampliar, cambiar esto para describir la fase de entrega ).
+
+Con Parqueando Ando transformamos un proceso incierto, repetitivo, estresante en una experiencia rápida, informada y eficiente, buscando ofrecer una solución práctica que beneficie tanto a los estudiantes como a la universidad, contribuyendo a una movilidad universitaria más inteligente, rápida y eficiente.
