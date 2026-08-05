@@ -69,27 +69,38 @@ Parqueando Ando is intended for members of the EAFIT University community and vi
 
 ### 1.4 Limitations
 
-#### Regulatory Policies
+**Regulatory Policies**
+The system shall comply with Universidad EAFIT policies regarding the acceptable use of information systems and the protection of user information. Personal data shall be handled according to applicable Colombian data protection regulations.
 
-#### Hardware Limitations
+**Hardware Limitations**
+The system does not depend on dedicated hardware such as parking sensors, cameras, RFID readers, or automatic gate controllers. Users only require a device with Internet access and a modern web browser.
 
-#### Interfaces to Other Applications
+**Interfaces to Other Applications**
+The system operates independently and does not integrate directly with Universidad EAFIT systems. External transportation platforms (Uber, DiDi, and InDrive) are accessed only through hyperlinks and no data exchange is performed.
 
-#### Parallel Operation
+**Parallel Operation**
+The system shall support multiple concurrent users accessing and updating parking information without affecting data consistency.
 
-#### Audit Functions
+**Audit Functions**
+The system shall record parking availability reports together with the associated user and timestamp to support future auditing and administration.
 
-#### Control Functions
+**Control Functions**
+Administrators shall be able to manage parking lots and remove invalid parking reports.
 
-#### Communication Protocols
+**Communication Protocols**
+Communication between clients and the server shall use HTTP/HTTPS over TCP/IP.
 
-#### Quality Requirements
+**Quality Requirements**
+The system shall provide reliable parking information, maintain consistent response times, and present an intuitive user interface compatible with desktop and mobile devices.
 
-#### Criticality
+**Criticality**
+The application is not safety-critical. Temporary failures may reduce usability but do not pose risks to users or university operations.
 
-#### Safety and Security
+**Safety and Security**
+User authentication shall be managed using Django Authentication. Passwords shall be securely hashed and authenticated sessions shall use signed server-side session cookies.
 
-#### Physical and Mental Considerations
+**Physical and Mental Considerations**
+The interface shall use readable typography, sufficient color contrast, descriptive labels, and responsive layouts to reduce user effort and support users with mild visual or motor impairments.
 
 ---
 
