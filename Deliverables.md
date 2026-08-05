@@ -7,7 +7,9 @@
 
 Parqueando-ando is a web application where anyone who needs to park at EAFIT university can be used, including students, faculty, staff and visitors. It serves as a central, collaborative hub where drivers can check and update parking space availability in real time.
 
-**System Interfaces** The application runs as an isolated software environment. It maintains no external integrations, data feeds, or API connections with Universidad EAFIT institutional systems (such as academic databases like SIA, campus security networks, or automated parking gate barriers). User authentication, report tracking, and zone availability display are handled entirely within the core Django engine and its local relational database.
+**System Interfaces** 
+
+The application runs as an isolated software environment. It maintains no external integrations, data feeds, or API connections with Universidad EAFIT institutional systems (such as academic databases like SIA, campus security networks, or automated parking gate barriers). User authentication, report tracking, and zone availability display are handled entirely within the core Django engine and its local relational database.
 
 **User Interfaces** The system presents a responsive web interface built with a standard fluid grid layout, adapting to desktop, tablet, and mobile screen sizes alike. Layouts are constructed using Django HTML templates enhanced with Bootstrap 5 styling and lightweight vanilla JavaScript. All user-facing screens, instructions, and error messages are localized in Spanish (es-co). Interactions rely on standard web navigation and form submissions.
 
