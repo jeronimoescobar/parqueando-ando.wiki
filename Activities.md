@@ -106,7 +106,7 @@ The Parqueando Ando system COULD authenticate registered users securely before p
 
 **21. External transportation links (S) - New requirement**
 
-The Parqueando Ando system SHOULD provide quick access links to external transportation and carpooling services, allowing users to open platforms such as Uber, DiDi, InDrive, or carpoolservices when parking is unavailable.
+The Parqueando Ando system SHOULD provide quick access links to external transportation services, allowing users to open platforms such as Uber, DiDi, or InDrive whenever the user requires or wishes to use them.
 
 ## Requirements Specification (Using template)
 
@@ -148,7 +148,7 @@ The Parqueando Ando system SHOULD provide quick access links to external transpo
 | FR34 | The Parqueando Ando system should display a graphical indicator of the estimated occupancy level for each parking lot. |
 | FR35 | The Parqueando Ando system should allow users to filter parking lots by space type. |
 | FR36 | If an administrator is logged in, then the Parqueando Ando system shall allow the administrator to configure the available space types for a parking lot. |
-| FR37 | (NEW) The Parqueando Ando system should provide users with the ability to access external transportation and carpooling services through quick links to third-party platforms when parking is unavailable. |
+| FR37 | (NEW) The Parqueando Ando system should provide users with quick links to external transportation services, enabling them to access third-party platforms such as Uber, DiDi, or InDrive whenever they require or wish to use them. |
 
 ## Pitch - Draft Version
 
