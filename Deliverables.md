@@ -144,22 +144,21 @@ The interface shall use readable typography, sufficient color contrast, descript
 
 | ID | Requirement |
 |----|-------------|
-| FR01 | The Parqueando Ando system shall allow users to register and authenticate using their credentials. |
-| FR02 | The Parqueando Ando system shall allow authenticated users to manage their profile information. |
+| FR1–FR4 | User authentication requirements, including user registration, login, profile viewing, and profile management. |
 
 #### Parking Management
 
 | ID | Requirement |
 |----|-------------|
-| FR03 | The Parqueando Ando system shall display parking lot availability, occupancy status, estimated waiting time, and parking lot information. |
-| FR04 | The Parqueando Ando system shall allow users to submit parking availability reports and shall update the displayed status based on the latest valid report. |
+| FR5–FR12 | Parking information requirements, including parking lot listing, occupancy status, estimated occupancy, maps, recommendations, search, filters, and parking history. |
+| FR14–FR36 | Parking management requirements, including administrator functions, parking reports, validation, parking lot management, statistics, parking space types, and related functionality. |
 
 #### Notifications
 
 | ID | Requirement |
 |----|-------------|
-| FR05 | The Parqueando Ando system should notify users when the status of a selected parking lot changes. |
-| FR06 | The Parqueando Ando system should provide users with quick links to external transportation services, enabling users to access platforms such as Uber, DiDi, or InDrive whenever they require or wish to use them. |
+| FR13 | User notifications when the status of a selected parking lot changes. |
+| FR37 | Quick links to external transportation services, allowing users to access third-party platforms such as Uber, DiDi, or InDrive whenever desired. |
 
 ### 2.2 Usability Requirements
 
@@ -175,7 +174,7 @@ The interface shall use readable typography, sufficient color contrast, descript
 | ID | Requirement |
 |----|-------------|
 | UR03 | The system shall provide a responsive interface compatible with desktop, tablet, and mobile devices. |
-| UR04 | The interface shall use readable fonts, sufficient color contrast, and descriptive labels to improve accessibility.
+| UR04 | The interface shall use readable fonts, sufficient color contrast, and descriptive labels to improve accessibility. |
 
 ### 2.3 Logical Database Requirements
 
