@@ -103,40 +103,38 @@ Parqueando Ando is intended for members of the EAFIT University community and vi
 
 ### 1.4 Limitations
 
-**Regulatory Policies**
+#### Regulatory Policies
 The system shall comply with Universidad EAFIT policies regarding the acceptable use of information systems and the protection of user information. Personal data shall be handled according to applicable Colombian data protection regulations.
 
-**Hardware Limitations**
+#### Hardware Limitations
 The system does not depend on dedicated hardware such as parking sensors, cameras, RFID readers, or automatic gate controllers. Users only require a device with Internet access and a modern web browser.
 
-**Interfaces to Other Applications**
-The system operates independently and does not integrate directly with Universidad EAFIT systems. External transportation platforms (Uber, DiDi, and InDrive) are accessed only through hyperlinks and no data exchange is performed.
+#### Interfaces to Other Applications
+The system operates independently and does not integrate directly with Universidad EAFIT systems. External transportation platforms (Uber, DiDi, and InDrive) are accessed only through hyperlinks, and no data exchange is performed.
 
-**Parallel Operation**
+#### Parallel Operation
 The system shall support multiple concurrent users accessing and updating parking information without affecting data consistency.
 
-**Audit Functions**
+#### Audit Functions
 The system shall record parking availability reports together with the associated user and timestamp to support future auditing and administration.
 
-**Control Functions**
+#### Control Functions
 Administrators shall be able to manage parking lots and remove invalid parking reports.
 
-**Communication Protocols**
+#### Communication Protocols
 Communication between clients and the server shall use HTTP/HTTPS over TCP/IP.
 
-**Quality Requirements**
+#### Quality Requirements
 The system shall provide reliable parking information, maintain consistent response times, and present an intuitive user interface compatible with desktop and mobile devices.
 
-**Criticality**
+#### Criticality
 The application is not safety-critical. Temporary failures may reduce usability but do not pose risks to users or university operations.
 
-**Safety and Security**
+#### Safety and Security
 User authentication shall be managed using Django Authentication. Passwords shall be securely hashed and authenticated sessions shall use signed server-side session cookies.
 
-**Physical and Mental Considerations**
+#### Physical and Mental Considerations
 The interface shall use readable typography, sufficient color contrast, descriptive labels, and responsive layouts to reduce user effort and support users with mild visual or motor impairments.
-
----
 
 ## 2. Software Requirements
 
@@ -144,68 +142,88 @@ The interface shall use readable typography, sufficient color contrast, descript
 
 #### Authentication
 
-##### FR01
-
-##### FR02
+| ID | Requirement |
+|----|-------------|
+| FR01 | The Parqueando Ando system shall allow users to register and authenticate using their credentials. |
+| FR02 | The Parqueando Ando system shall allow authenticated users to manage their profile information. |
 
 #### Parking Management
 
-##### FR03
-
-##### FR04
+| ID | Requirement |
+|----|-------------|
+| FR03 | The Parqueando Ando system shall display parking lot availability, occupancy status, estimated waiting time, and parking lot information. |
+| FR04 | The Parqueando Ando system shall allow users to submit parking availability reports and shall update the displayed status based on the latest valid report. |
 
 #### Notifications
 
-##### FR05
-
-##### FR06
-
----
+| ID | Requirement |
+|----|-------------|
+| FR05 | The Parqueando Ando system should notify users when the status of a selected parking lot changes. |
+| FR06 | The Parqueando Ando system should provide users with quick links to external transportation services, enabling users to access platforms such as Uber, DiDi, or InDrive whenever they require or wish to use them. |
 
 ### 2.2 Usability Requirements
 
 #### Performance
 
-##### UR01
-
-##### UR02
+| ID | Requirement |
+|----|-------------|
+| UR01 | The system shall display requested parking information within 3 seconds under normal operating conditions. |
+| UR02 | The system shall support multiple concurrent users without significant degradation of performance. |
 
 #### Accessibility
 
-##### UR03
-
-##### UR04
-
----
+| ID | Requirement |
+|----|-------------|
+| UR03 | The system shall provide a responsive interface compatible with desktop, tablet, and mobile devices. |
+| UR04 | The interface shall use readable fonts, sufficient color contrast, and descriptive labels to improve accessibility.
 
 ### 2.3 Logical Database Requirements
 
 #### Entities
 
 #### Users
+Stores user account information including authentication credentials and profile data.
 
 #### Vehicles
+Stores information about user vehicles associated with registered accounts.
 
 #### Parking Lots
+Stores parking lot information including the parking lot name, location, estimated capacity, occupancy status, estimated waiting time, and supported parking space types.
 
 #### Notifications
+Stores user notification preferences and notification records generated by the system.
 
-#### Relationships
+### Relationships
+
+- One User may register multiple Vehicles.
+- One User may submit multiple parking availability reports.
+- One Parking Lot may receive multiple parking availability reports.
+- One User may receive multiple Notifications.
 
 #### Integrity Constraints
 
+- Every parking availability report shall reference an existing parking lot.
+- Every vehicle shall belong to exactly one registered user.
+- Parking occupancy status values shall be limited to **Available**, **Limited**, or **Full**.
+- Only authenticated administrators shall be allowed to modify parking lot information.
+
 #### Data Retention
 
----
+Parking availability reports shall be stored for historical reference and auditing purposes. Future versions of the system may periodically remove outdated reports through automated maintenance tasks.
 
-### 3. Video
+## 3. Video
 
-#### Video Link
+### Video Link
 
-#### Participants
+[Parqueando Ando - Sprint 1](https://www.youtube.com/watch?v=LxYF0J_Tw7g)
 
-#### Covered Topics
+### Participants
 
----
+- Alejandro Cifuentes
+- David Zapata
+- Nicolás Moreno
+- Jerónimo Escobar
+
+
 
 </details>
