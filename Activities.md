@@ -164,6 +164,6 @@ Aunque el proyecto está diseñado inicialmente para EAFIT, esta solución puede
 
 Con Parqueando Ando, buscamos transformar un proceso incierto y repetitivo en una experiencia rápida, informada y eficiente, aprovechando mejor la infraestructura existente y contribuyendo a una movilidad universitaria más inteligente.
 
-# Component Diagram
+## Component Diagram
 
 <img width="1718" height="915" alt="image" src="https://github.com/user-attachments/assets/6d1e2ec2-cf9a-46bc-ad5b-b834c3ca7d68" />
