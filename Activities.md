@@ -163,3 +163,7 @@ Adicionalmente, Parqueando Ando muestra un tiempo estimado de espera para cada z
 Aunque el proyecto está diseñado inicialmente para EAFIT, esta solución puede adaptarse a otras universidades que enfrentan problemas similares de movilidad y alta demanda de estacionamiento. Al ofrecer información centralizada y actualizada, se reducen los recorridos innecesarios, las filas, la congestión y el estrés asociado a buscar parqueadero.
 
 Con Parqueando Ando, buscamos transformar un proceso incierto y repetitivo en una experiencia rápida, informada y eficiente, aprovechando mejor la infraestructura existente y contribuyendo a una movilidad universitaria más inteligente.
+
+# Component / Module Diagram
+
+<img width="1719" height="915" alt="image" src="https://github.com/user-attachments/assets/6a00a934-0635-40c6-b385-6c671a11dc3b" />
