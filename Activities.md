@@ -167,3 +167,8 @@ Con Parqueando Ando, buscamos transformar un proceso incierto y repetitivo en un
 ## Component Diagram
 
 <img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/a30cba79-557a-44f0-ac86-c211c19a2bb3" />
+
+## data Model
+
+<img width="1024" height="400" alt="image" src="https://github.com/user-attachments/assets/a695cfe6-4d48-44ea-af01-db7ebea6b7bc" />
+
