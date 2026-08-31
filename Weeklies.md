@@ -42,3 +42,4 @@
 ## Weekly 7 - 31 aug 2026
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 | ------- | --------------------------- | --------------------- | --------------------- |
+| Jeronimo Escobar | I created the component diagram for the project and continued working on Deliverable 2, making progress on the organization and development of the necessary elements to complete it. I also reviewed and improved some aspects of the deliverable to make it clearer and more complete. | None. | Finish my part of Deliverable 2, make the final adjustments, and have everything ready for the submission and presentation of the deliverable. |
