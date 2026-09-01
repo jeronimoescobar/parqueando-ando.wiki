@@ -236,3 +236,6 @@ Parking availability reports shall be stored for historical reference and auditi
 ## 1.2 Component Diagram
 
 ## 1.3 Data Model
+
+<img width="1500" height="700" alt="DM" src="https://github.com/user-attachments/assets/79422221-ef3d-4732-84bb-fa5cf051f634" />
+
