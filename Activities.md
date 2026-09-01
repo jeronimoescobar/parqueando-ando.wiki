@@ -172,3 +172,6 @@ Con Parqueando Ando, buscamos transformar un proceso incierto y repetitivo en un
 
 <img width="1024" height="400" alt="image" src="https://github.com/user-attachments/assets/a695cfe6-4d48-44ea-af01-db7ebea6b7bc" />
 
+## Deployment Diagram
+
+<img width="1616" height="973" alt="image" src="https://github.com/user-attachments/assets/eac1408d-f9cb-48a0-b99a-5c0ba490a361" />
