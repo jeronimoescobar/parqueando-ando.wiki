@@ -228,10 +228,15 @@ Parking availability reports shall be stored for historical reference and auditi
 </details>
 
 <details>
+
 <summary><strong>Deliverable 2: Solution Design + Functionality Preview</strong></summary>
 
+# Deliverable 2
+
 # 1. Architecture & Data
+
 ## 1.1 Deployment Diagram
+
 <img width="1533" height="714" alt="image" src="https://github.com/user-attachments/assets/f5116d40-8d4b-4402-8246-bf22677e6786" />
 
 **Description:** The Parqueando-Ando deployment diagram illustrates the system's physical and logical architecture across client devices, an application server, and external cloud services. Client access is provided via web browsers on PC (Windows, macOS) and Mobile (Android, iOS) devices communicating with the Application Server over HTTP/HTTPS. The application server operates on a Python 3.12 environment powered by the Django framework, housing the modular core, reports, and administration applications, alongside an embedded SQLite3 database managing the ParkingLot, ParkingReport, and administrator tables. Additionally, the system integrates third-party cloud services, including jsDelivr CDN for Bootstrap 5.3.3, unpkg CDN for Leaflet.js 1.9.4, OpenStreetMap for campus map tiles, and external mobility services for Uber, DiDi, and InDrive.
@@ -249,3 +254,4 @@ Parking availability reports shall be stored for historical reference and auditi
 
 
 ## 3. Video
+
