@@ -231,7 +231,7 @@ Parking availability reports shall be stored for historical reference and auditi
 
 <summary><strong>Deliverable 2: Solution Design + Functionality Preview</strong></summary>
 
-# Deliverable 2
+# Deliverable 2: Solution Design + Functionality Preview
 
 # 1. Architecture & Data
 
