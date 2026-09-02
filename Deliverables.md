@@ -246,3 +246,6 @@ Parking availability reports shall be stored for historical reference and auditi
 **Description:** The Parqueando-Ando data model uses a modular structure divided into core, reports, and administration. The core module manages the ParkingLot entity with total capacities and vehicle-specific occupancy counts for cars, motorcycles, and PMR spaces. The reports module handles the ParkingReport entity, linked to ParkingLot via a foreign key (lot_id), to record user updates on space availability and report status. Lastly, the administration module defines the administrator entity, enabling staff to manage parking lots and validate or dismiss submitted reports.
 
 ## 2. Mockups
+
+
+## 3. Video
