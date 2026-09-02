@@ -244,6 +244,10 @@ Parking availability reports shall be stored for historical reference and auditi
 
 ## 1.2 Component Diagram
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/197ffff5-c8e0-43e4-b805-8ea2297e3490" />
+
+**Description:** The Parqueando-Ando component diagram organizes the system’s functional requirements across Sprints 1 and 2 into three decoupled software modules: CORE, REPORTS, and ADMINISTRATION. The CORE module handles primary public-facing features, including parking visualization, real-time occupancy status, interactive mapping, lot recommendations, waiting time estimates, capacity breakdowns, and external transport links (FR5, FR6, FR7, FR8, FR9, FR10, FR26, FR27, FR37). The REPORTS module manages community-driven data, processing user submissions for available spaces, occupied spaces, incorrect information, and full-lot notifications (FR21, FR22, FR30, FR28). Finally, the ADMINISTRATION module provides administrative oversight, supporting dashboard analytics, parking data management, and report moderation, such as validating or removing user-submitted reports (FR16, FR17, FR32, FR34).
+
 ## 1.3 Data Model
 
 <img width="700" height="400" alt="DM" src="https://github.com/user-attachments/assets/79422221-ef3d-4732-84bb-fa5cf051f634" />
