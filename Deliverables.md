@@ -232,6 +232,8 @@ Parking availability reports shall be stored for historical reference and auditi
 
 # 1. Architecture & Data
 ## 1.1 Deployment Diagram
+<img width="1534" height="718" alt="image" src="https://github.com/user-attachments/assets/e92a3e83-55b5-4b81-97de-f9316d7359e0" />
+
 
 ## 1.2 Component Diagram
 
