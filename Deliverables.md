@@ -256,6 +256,22 @@ Parking availability reports shall be stored for historical reference and auditi
 
 ## 2. Mockups
 
+The following mockups present the proposed design and functionality of the application as developed and envisioned up to Sprint 2. They provide a visual representation of the main screens, user flows, and features that have been considered throughout the development process.
+
+The mockups include a variety of functionalities related to the management and visualization of construction projects, representing the expected interaction between users and the system.
+
+It is important to note that these mockups were created based on an earlier version of the project requirements and design decisions. Therefore, some elements, screens, or functionalities may change during the subsequent stages of development. The mockups should be considered a reference for the intended user experience and general structure of the application rather than a definitive representation of the final implementation.
+
+As development progresses, the interface and functionality may be adjusted according to technical requirements, feedback, usability considerations, and changes identified during the remaining sprints.
+
+Overall, these mockups serve as a visual reference for the project's current progress and the functionality planned up to Sprint 2.
+<img width="1777" height="608" alt="Captura de pantalla 2026-09-01 235024" src="https://github.com/user-attachments/assets/094d87cb-079a-45ff-bb27-1c4be0ec6af7" />
+<img width="1681" height="811" alt="Captura de pantalla 2026-09-01 234953" src="https://github.com/user-attachments/assets/a0d038c2-b986-47a0-92f0-47f278af868d" />
+<img width="1756" height="577" alt="Captura de pantalla 2026-09-01 234919" src="https://github.com/user-attachments/assets/2c86c2cf-7379-4704-a88f-495a8dc74a6b" />
+<img width="1653" height="627" alt="Captura de pantalla 2026-09-01 234911" src="https://github.com/user-attachments/assets/3200fcc2-2533-4864-90b4-e97aa513a800" />
+<img width="1697" height="865" alt="Captura de pantalla 2026-09-01 235603" src="https://github.com/user-attachments/assets/af15d23c-4fed-4215-a283-40cdf08352e8" />
+<img width="1458" height="530" alt="Captura de pantalla 2026-09-01 235518" src="https://github.com/user-attachments/assets/d4c886a7-f48f-45cd-bca1-18717cd017f1" />
+
 
 ## 3. Video
 
