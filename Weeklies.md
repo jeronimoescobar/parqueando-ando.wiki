@@ -48,8 +48,13 @@
 |david zapata| Continued working on the implementation of FR27 (parking lot details) and FR34 (validate parking reports), focusing on the core logic of each one and testing them as development progressed. Both features are still halfway done, since there are a few parts left to complete before considering them finished.|A few bugs came up during development, but they were identified and fixed, so they're no longer an issue.|Finish fully implementing FR27 and FR34, make the final adjustments needed, and have everything ready and tested for the Sprint 2 delivery.|
 | Nicolas Moreno | Completed my assigned Sprint 1 tasks and finished all of my requirements. The sprint is mostly complete, with the remaining work focused on integrating the team's code. | The main pending task is completing the layouts for each parking lot. | Focus on bug fixes, integrate the team's code, and finish the layouts for each parking lot. |
 
-## Weekly 8 - 08 sep 2026
+## Weekly 8 - 07 sep 2026
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 | ------- | --------------------------- | --------------------- | --------------------- |
 | Nicolas Moreno | Completed and delivered the Sprint 2 work. During the week, the integration of all requirements was uploaded, along with fixes for the errors found during the process. | There were some integration issues with two requirements when connecting them with the rest of the system, but they were successfully resolved. | Conduct the Sprint 2 retrospective and assign the new functionalities for the next sprint. |
 |Alejandro Cifuentes| Refactored and renamed the adminpanel Django app to administration to align 100% with the official architecture diagrams. Verified the application suite and updated unit tests. Finalized the Deployment Diagram and Data Model for Deliverable 2. Completed the Sprint 2 presentation and team retrospective. | No current blockers. The main branch codebase is tested, clean, and fully pushed to GitHub.| Assign the new functionalities for the next sprint|
+
+## Weekly 9 - 14 sep 2026
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+| ------- | --------------------------- | --------------------- | --------------------- |
+| Nicolas Moreno | Reviewed the Sprint 2 work, identified pending issues, and checked the comments and feedback from the Sprint 2 retrospective. | When reloading the page, some Metro line information does not load correctly, so the web scraping needs further fixes. | Assign the new functionalities for Sprint 3, continue fixing the web scraping issues, and prepare to start working on the new requirements. |
