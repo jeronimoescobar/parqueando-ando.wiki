@@ -58,3 +58,4 @@
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 | ------- | --------------------------- | --------------------- | --------------------- |
 | Nicolas Moreno | Reviewed the Sprint 2 work, identified pending issues, and checked the comments and feedback from the Sprint 2 retrospective. | When reloading the page, some Metro line information does not load correctly, so the web scraping needs further fixes. | Assign the new functionalities for Sprint 3, continue fixing the web scraping issues, and prepare to start working on the new requirements. |
+|Alejandro Cifuentes| Feedback regarding mobile adaptability and font readability was analyzed, and research was conducted on how it could be integrated.| None.| Plan and assign new requirements for the upcoming sprint, investigate and debug potential errors, and coordinate next tasks with the team.|
