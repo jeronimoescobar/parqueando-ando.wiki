@@ -169,9 +169,10 @@ Con Parqueando Ando, buscamos transformar un proceso incierto y repetitivo en un
 <img width="1241" height="1268" alt="image" src="https://github.com/user-attachments/assets/d811204a-474d-47f2-bbcd-a0a999fc1368" />
 
 
-## data Model
+## data Model (Sprint 3)
 
-<img width="1024" height="400" alt="image" src="https://github.com/user-attachments/assets/a695cfe6-4d48-44ea-af01-db7ebea6b7bc" />
+<img width="1024" height="388" alt="image" src="https://github.com/user-attachments/assets/eb632ef9-f6b1-4d49-82af-a2dfb49ce585" />
+
 
 ## Deployment Diagram
 
