@@ -64,7 +64,7 @@
 | Nicolas Moreno | Reviewed the Sprint 2 work, identified pending issues, and checked the comments and feedback from the Sprint 2 retrospective. | When reloading the page, some Metro line information does not load correctly, so the web scraping needs further fixes. | Assign the new functionalities for Sprint 3, continue fixing the web scraping issues, and prepare to start working on the new requirements. |
 |david zapata| Implemented FR27 (parking lot detail page) and FR34 (report validation in the admin panel). Fixed the 500 error on the detail view and merged the changes into main via PR #40.| None currently. The issues found during implementation (missing template, reports not visible in admin) were both resolved before merging.| Assign and start working on the new requirements for Sprint 3, and support the team with any remaining fixes.|
 
-## Weekly 9 - 14 sep 2026
+## Weekly 10 - 21 sep 2026
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 | ------- | --------------------------- | --------------------- | --------------------- |
 |Alejandro Cifuentes| Defined and assigned my individual functional requirements for Sprint 3, analyzed their technical scope and dependencies, and aligned task distribution with the team. |None.| Begin developing the assigned Sprint 3 functionalities, set up feature branches, and start implementing the backend logic and interface changes.|
