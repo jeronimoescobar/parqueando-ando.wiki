@@ -174,9 +174,10 @@ Con Parqueando Ando, buscamos transformar un proceso incierto y repetitivo en un
 <img width="1024" height="388" alt="image" src="https://github.com/user-attachments/assets/eb632ef9-f6b1-4d49-82af-a2dfb49ce585" />
 
 
-## Deployment Diagram
+## Deployment Diagram (Sprint 3)
 
-<img width="1616" height="973" alt="image" src="https://github.com/user-attachments/assets/eac1408d-f9cb-48a0-b99a-5c0ba490a361" />
+<img width="707" height="404" alt="image" src="https://github.com/user-attachments/assets/5093708c-0139-46dc-a035-5342002b40cf" />
+
 
 ## Brand Identity
 ### logo (Opcion 1)
