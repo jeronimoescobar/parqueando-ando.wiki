@@ -178,15 +178,17 @@ Con Parqueando Ando, buscamos transformar un proceso incierto y repetitivo en un
 
 <img width="1616" height="973" alt="image" src="https://github.com/user-attachments/assets/eac1408d-f9cb-48a0-b99a-5c0ba490a361" />
 
-## Identidad de marca
-### logo
+## Brand Identity
+### logo (Opcion 1)
 <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/06ff9ece-8c39-4639-84b5-fa6c72ef085d" />
 
-### Slogan
+### Slogan (Opcion 1)
 Find your space, in real time.
 
-### Color palette
+### Color palette (Opcion 1)
 
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/0730d6e5-6213-4bcf-a924-b4d83506e058" />
 
-
+### Logo, Slogan, Color palette (Opcion 2)
+<img width="1408" height="768" alt="Gemini_Generated_Image_5bkdvn5bkdvn5bkd" src="https://github.com/user-attachments/assets/223209fa-6523-4ed2-a65a-8b82c855f15e" />
+<img width="1408" height="768" alt="Gemini_Generated_Image_tftebctftebctfte" src="https://github.com/user-attachments/assets/121b0bb1-6be0-4d02-97f0-3c4db4b8dca5" />
