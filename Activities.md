@@ -181,3 +181,11 @@ Con Parqueando Ando, buscamos transformar un proceso incierto y repetitivo en un
 ### logo
 <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/06ff9ece-8c39-4639-84b5-fa6c72ef085d" />
 
+### Slogan
+Find your space, in real time.
+
+### Color palette
+
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/0730d6e5-6213-4bcf-a924-b4d83506e058" />
+
+
