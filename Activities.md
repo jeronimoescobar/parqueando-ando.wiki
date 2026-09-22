@@ -193,3 +193,6 @@ Find your space, in real time.
 ### Logo, Slogan, Color palette (Opcion 2)
 <img width="1408" height="768" alt="Gemini_Generated_Image_5bkdvn5bkdvn5bkd" src="https://github.com/user-attachments/assets/223209fa-6523-4ed2-a65a-8b82c855f15e" />
 <img width="1408" height="768" alt="Gemini_Generated_Image_tftebctftebctfte" src="https://github.com/user-attachments/assets/121b0bb1-6be0-4d02-97f0-3c4db4b8dca5" />
+
+## Usability Evaluation 
+https://docs.google.com/spreadsheets/d/10ppUsyIvrRmRHzIldaF3vNowpyWOn4pb/edit?usp=sharing&ouid=107892422022941899746&rtpof=true&sd=true
