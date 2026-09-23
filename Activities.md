@@ -75,9 +75,9 @@ The Parqueando Ando system COULD provide users with historical parking availabil
 The Parqueando Ando system COULD notify users when the availability status of a selected parking lot changes.
 
 
-**15. Responsive web interface (C)**
+**15. Context-aware interface adaptation (C)**
 
-The Parqueando Ando system COULD provide a responsive web interface that adapts to different screen sizes.
+The Parqueando Ando system COULD adapt its interface and interaction elements to different screen sizes and devices, ensuring that users can easily access parking availability, navigation, and parking-related information without loss of usability or functionality.
 
 
 **16. Administrator dashboard (S)**
@@ -181,17 +181,17 @@ Con Parqueando Ando, buscamos transformar un proceso incierto y repetitivo en un
 
 
 ## Brand Identity
-### logo (Opcion 1)
+### logo (Option 1)
 <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/06ff9ece-8c39-4639-84b5-fa6c72ef085d" />
 
-### Slogan (Opcion 1)
+### Slogan (Option 1)
 Find your space, in real time.
 
-### Color palette (Opcion 1)
+### Color palette (Option 1)
 
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/0730d6e5-6213-4bcf-a924-b4d83506e058" />
 
-### Logo, Slogan, Color palette (Opcion 2)
+### Logo, Slogan, Color palette (Option 2)
 <img width="1408" height="768" alt="Gemini_Generated_Image_5bkdvn5bkdvn5bkd" src="https://github.com/user-attachments/assets/223209fa-6523-4ed2-a65a-8b82c855f15e" />
 <img width="1408" height="768" alt="Gemini_Generated_Image_tftebctftebctfte" src="https://github.com/user-attachments/assets/121b0bb1-6be0-4d02-97f0-3c4db4b8dca5" />
 
