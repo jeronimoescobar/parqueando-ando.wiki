@@ -70,3 +70,8 @@
 |Alejandro Cifuentes| Defined and assigned my individual functional requirements for Sprint 3, analyzed their technical scope and dependencies, and aligned task distribution with the team. |None.| Begin developing the assigned Sprint 3 functionalities, set up feature branches, and start implementing the backend logic and interface changes.|
 | Jeronimo Escobar | Assigned my functional requirements for Sprint 3 and started working on their implementation. | None. | Finish the implementation of the Sprint 3 requirements. |
 | Nicolas Moreno | Developed FR11, FR25, and FR23. Some features still need improvements and the search functionality needs to be further refined. | Some issues were identified during development and integration, but their solutions are already known. Further improvements will be addressed while refining the interface and completing other requirements. | Focus on the interface design, defining the visual proposal, color scheme, and overall look and feel of the application. |
+
+## Weekly 11 - 28 sep 2026
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+| ------- | --------------------------- | --------------------- | --------------------- |
+|Alejandro Cifuentes| Implemented the user registration feature (FR1) and parking rules page (FR29)|OpenStreetMap blocked our map rendering on localhost, so I resolved it by switching to Esri map tiles.| Implement the feature (FR36), update and align the architectural and data diagrams with the current codebase,  complete and prepare all final requirements to deliver Sprint 3.|
