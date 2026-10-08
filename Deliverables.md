@@ -281,3 +281,16 @@ https://youtu.be/IS8zFNx_2Io
 
 <details>
 <summary><strong>Deliverable 3 – Parqueando-ando (MVP)</strong></summary>
+
+# 1. Architecture & Data
+
+## 1.1 Deployment Diagram
+
+## 1.2 Component Diagram
+
+## 1.3 Data Model
+
+# 2. Corporate Image
+
+
+
