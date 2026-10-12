@@ -292,5 +292,14 @@ https://youtu.be/IS8zFNx_2Io
 
 # 2. Corporate Image
 
+### logo
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/06ff9ece-8c39-4639-84b5-fa6c72ef085d" />
+
+### Slogan
+
+### Color palette
+
+
+
 ## video
 
