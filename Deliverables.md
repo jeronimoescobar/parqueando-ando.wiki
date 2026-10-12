@@ -296,10 +296,22 @@ https://youtu.be/IS8zFNx_2Io
 <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/06ff9ece-8c39-4639-84b5-fa6c72ef085d" />
 
 ### Slogan
+Find your space, in real time.
 
 ### Color palette
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/0730d6e5-6213-4bcf-a924-b4d83506e058" />
 
+### Screenshots of the main interfaces
 
+<img width="1480" height="762" alt="image" src="https://github.com/user-attachments/assets/0435178c-2436-4f83-9e5c-f845443b79c3" />
+
+<img width="1476" height="766" alt="image" src="https://github.com/user-attachments/assets/8aa3a62f-5938-47fb-85d8-dd604a5f4adc" />
+
+<img width="1478" height="766" alt="image" src="https://github.com/user-attachments/assets/1f6ca7bc-07a0-4862-a569-2b70a4ed5d2e" />
+
+<img width="1480" height="766" alt="image" src="https://github.com/user-attachments/assets/e9656033-e7fd-4a81-9335-695e586541db" />
+
+<img width="1478" height="765" alt="image" src="https://github.com/user-attachments/assets/f12fabdb-116f-4766-8cde-3a9a06890616" />
 
 ## video
 
