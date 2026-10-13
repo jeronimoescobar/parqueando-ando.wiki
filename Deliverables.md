@@ -314,15 +314,12 @@ Relationships added in Sprint 3: a user submits reports, marks lots as favorites
 
 # 2. Corporate Image
 
-### logo
+### logo, Color & identity
 
 <img width="1408" height="768" alt="656640033-223209fa-6523-4ed2-a65a-8b82c855f15e (2)" src="https://github.com/user-attachments/assets/d3b18176-b006-41e5-bfd2-5d7f63b9d9ef" />
 
 ### Slogan
 Parquea. Sigue. Aprende.
-
-### Color palette
-<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/0730d6e5-6213-4bcf-a924-b4d83506e058" />
 
 ### Screenshots of the main interfaces
 
