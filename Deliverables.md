@@ -294,6 +294,20 @@ https://youtu.be/IS8zFNx_2Io
 **Description:** This diagram illustrates the modular software architecture of the ParqueandoAndo platform, highlighting the separation of concerns across the presentation layer, business logic, and data persistence. It demonstrates how user interactions via responsive web interfaces—built with Bootstrap and Leaflet.js—are coordinated across the four main Django applications: core for parking management and interactive maps, reports for community occupancy updates, administration for system audits and rules, and accounts for secure authentication. Additionally, it models how the backend leverages the Django ORM to query the database and coordinates with external services such as OpenStreetMap tile servers, Metro de Medellín status scraping, and mobility platform links.
 
 ## 1.3 Data Model
+<img width="1139" height="778" alt="image" src="https://github.com/user-attachments/assets/18200926-dba8-4359-ad9a-9de7a8a7a7d4" />
+**Description:**This diagram describes the relational data model of ParqueandoAndo, organized into four Django apps: accounts, administration, core, and reports.
+
+The accounts package introduces the User entity, which represents a registered member of the EAFIT community. It stores authentication data (username, email, password hash) and account creation date. This entity is new for Sprint 3 and supports the registration, login, and profile-management requirements.
+
+The administration package contains the administrator entity (unchanged from Sprint 2), which manages parking lots and validates or discards parking reports. It also introduces ContactMessage, which lets a user send a message to the administrator and stores its resolution status.
+
+The core package holds the central business entities. ParkingLot (unchanged from Sprint 2) stores each lot’s identity, total and per-vehicle-type capacity, and current occupancy. Sprint 3 extends this package with ParkingSpot, representing individual spots within a lot and their real-time occupancy state; FavoriteParkingLot, which links a user to the lots they have bookmarked; ParkingNotificationSubscription, which lets a user opt in to availability alerts for a specific lot; and ParkingRule, which stores usage rules or restrictions per lot.
+
+The reports package contains ParkingReport, carried over from Sprint 2 with the same fields (report type, vehicle type, description, status, timestamps), plus a new reported_by foreign key linking each report to the user who submitted it — reflecting the shift from an admin-only model to a collaborative, user-driven reporting system.
+
+Relationships carried over from Sprint 2: an administrator manages multiple parking lots; a parking lot receives multiple reports; an administrator validates or discards each report.
+
+Relationships added in Sprint 3: a user submits reports, marks lots as favorites, and subscribes to notifications; a parking lot contains multiple parking spots and may have multiple rules; a user can send contact messages, which the administrator attends to.
 
 **Description:**
 # 2. Corporate Image
