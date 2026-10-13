@@ -287,6 +287,7 @@ https://youtu.be/IS8zFNx_2Io
 ## 1.1 Deployment Diagram
 
 ## 1.2 Component Diagram
+<img width="2000" height="2000" alt="component_diagram_final" src="https://github.com/user-attachments/assets/7b8b16c3-05b4-497c-be7f-794c72e6028e" />
 
 ## 1.3 Data Model
 
