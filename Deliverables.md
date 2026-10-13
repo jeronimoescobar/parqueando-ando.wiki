@@ -295,7 +295,7 @@ https://youtu.be/IS8zFNx_2Io
 
 ## 1.3 Data Model
 <img width="1139" height="778" alt="image" src="https://github.com/user-attachments/assets/18200926-dba8-4359-ad9a-9de7a8a7a7d4" />
-**Description:**This diagram describes the relational data model of ParqueandoAndo, organized into four Django apps: accounts, administration, core, and reports.
+**Description:** This diagram describes the relational data model of ParqueandoAndo, organized into four Django apps: accounts, administration, core, and reports.
 
 The accounts package introduces the User entity, which represents a registered member of the EAFIT community. It stores authentication data (username, email, password hash) and account creation date. This entity is new for Sprint 3 and supports the registration, login, and profile-management requirements.
 
