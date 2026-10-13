@@ -309,7 +309,7 @@ Relationships carried over from Sprint 2: an administrator manages multiple park
 
 Relationships added in Sprint 3: a user submits reports, marks lots as favorites, and subscribes to notifications; a parking lot contains multiple parking spots and may have multiple rules; a user can send contact messages, which the administrator attends to.
 
-**Description:**
+
 # 2. Corporate Image
 
 ### logo
