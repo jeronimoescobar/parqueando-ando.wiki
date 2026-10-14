@@ -289,7 +289,8 @@ https://youtu.be/IS8zFNx_2Io
 
 **Description:** This diagram represents the physical infrastructure and runtime deployment topology of the ParqueandoAndo system. It details the client-server interaction where desktop and mobile users access the platform through standard web browsers over HTTP. Requests are processed by the central Application Server running Python and Django within a dedicated execution environment, which directly interfaces with a local SQLite3 relational database containing all application data models. Furthermore, the architecture illustrates outgoing connections to external third-party nodes, including public CDNs (jsDelivr and unpkg) for frontend dependencies, OpenStreetMap servers for map tiles, and the official Metro de Medellín portal for real-time transit information.
 ## 1.2 Component Diagram
-<img width="2000" height="2000" alt="component_diagram_final" src="https://github.com/user-attachments/assets/7b8b16c3-05b4-497c-be7f-794c72e6028e" />
+<img width="1090" height="1870" alt="component_diagram_finalaaa" src="https://github.com/user-attachments/assets/9beb44e2-33fc-4a56-8f75-e4f5bc8d230f" />
+
 
 **Description:** This diagram illustrates the modular software architecture of the ParqueandoAndo platform, highlighting the separation of concerns across the presentation layer, business logic, and data persistence. It demonstrates how user interactions via responsive web interfaces—built with Bootstrap and Leaflet.js—are coordinated across the four main Django applications: core for parking management and interactive maps, reports for community occupancy updates, administration for system audits and rules, and accounts for secure authentication. Additionally, it models how the backend leverages the Django ORM to query the database and coordinates with external services such as OpenStreetMap tile servers, Metro de Medellín status scraping, and mobility platform links.
 
