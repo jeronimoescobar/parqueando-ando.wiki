@@ -85,4 +85,8 @@
 | ------- | --------------------------- | --------------------- | --------------------- |
 |Alejandro Cifuentes Arroyave| Delivered D3 presentation and retrospective; enforced 30-char username limit and mandatory email validation; hardened contact form validations; updated UML component diagram with routing and login dependencies.| None| Start implementation of newly assigned requirements for Sprint 3.|
 | Jeronimo Escobar | Delivered Sprint 3 and completed the project presentation and demonstration. Also fixed a color contrast issue in the web application to improve readability and the user interface. | None. | Begin implementing the newly assigned functional requirements for Sprint 4. |
+
+## Weekly 19 - 26 oct 2026
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+| ------- | --------------------------- | --------------------- | --------------------- |
 | Nicolas Moreno | Started Sprint 4 planning by reviewing the current state of the project and identifying the functionalities that still need to be integrated. | No issues or blockers identified so far. | Conduct the Sprint 3 retrospective, determine which functionalities remain to be integrated, and organize the pending tasks to ensure a successful start to Sprint 4. |
