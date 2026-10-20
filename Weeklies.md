@@ -84,3 +84,4 @@
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 | ------- | --------------------------- | --------------------- | --------------------- |
 |Alejandro Cifuentes Arroyave| Delivered D3 presentation and retrospective; enforced 30-char username limit and mandatory email validation; hardened contact form validations; updated UML component diagram with routing and login dependencies.| None| Start implementation of newly assigned requirements for Sprint 3.|
+| Jeronimo Escobar | Delivered Sprint 3 and completed the project presentation and demonstration. Also fixed a color contrast issue in the web application to improve readability and the user interface. | None. | Begin implementing the newly assigned functional requirements for Sprint 4. |
