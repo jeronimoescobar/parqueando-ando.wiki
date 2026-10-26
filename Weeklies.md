@@ -89,8 +89,9 @@
 |david zapata | Completed testing and improvements for FR18, FR3, and FR14. Fixed minor errors, supported the final integration of Sprint 3, and participated in the project presentation and demonstration.|Some minor issues appeared during testing and integration, but they were resolved.|Begin working on the newly assigned functional requirements for Sprint 4 and continue improving the application.|
 
 
-## Weekly 19 - 26 oct 2026
+## Weekly 14 - 26 oct 2026
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 | ------- | --------------------------- | --------------------- | --------------------- |
 | Nicolas Moreno | Started Sprint 4 planning by reviewing the current state of the project and identifying the functionalities that still need to be integrated. | No issues or blockers identified so far. | Conduct the Sprint 3 retrospective, determine which functionalities remain to be integrated, and organize the pending tasks to ensure a successful start to Sprint 4. |
 |david zapata| Reviewed the Sprint 4 backlog and selected the functional requirements assigned to me. Also discussed the upcoming tasks and planned how to start their implementation.|None|Start working on my assigned backlog requirements for Sprint 4 and make progress on their implementation.|
+|Alejandro Cifuentes | Assigned functional requirements for the upcoming sprint, analyzed dependencies, and researched implementation strategies and technical requirements. |No blockers | Begin the implementation of the assigned functional requirements.|
