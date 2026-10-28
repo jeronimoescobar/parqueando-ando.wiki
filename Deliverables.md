@@ -336,3 +336,120 @@ Parquea. Sigue. Aprende.
 
 ## video
 https://youtu.be/cLq--h6p38w
+
+</details>
+
+
+<details>
+<summary><strong> Deliverable 4: PMV + Documentation </strong></summary>
+
+# 1. Validation of Product Vision and Course Requirements
+
+## 1.1. Product Vision Board Validation
+
+| Element | Initial Definition | Achievement Level | Evidence |
+| :--- | :--- | :--- | :--- |
+| Vision |Our product is a web application for university students or anyone who need real-time information about parking availability on campus. It is called Parqueando Ando and is a web application that helps the user to find the most convenient parking lot before arriving at the university.   Unlike searching for parking without prior information, Parqueando Ando provides real-time parking availability, estimated waiting times, personalized parking recommendations based on the user's destination, and live traffic updates around campus. | Mostly Achieved (95%) | |
+| Target group | Anyone who needs to park at EAFIT University, including students, faculty, staff, and visitors. | Fully Achieved (100%) | |
+| Needs | • Real-time information about parking availability.<br>• A quick and easy way to find available parking lots.<br>• To save time searching for parking.<br>• To avoid arriving late to class because of parking difficulties. | Fully Achieved (100%) | |
+| Product | • User registration. (C)<br>• User login. (C)<br>• User profile. (C)<br>• Parking lot list. (M)<br>• Real time parking availability. (M)<br>• Available parking spaces. (M)<br>• Parking occupancy status. (M)<br>• Parking lot map. (M)<br>• Recommended parking lot. (S)<br>• Estimated waiting time. (M)<br>• Search parking lots. (S)<br>• Filter parking lots. (S)<br>• Parking availability history. (C)<br>• Notifications and alerts. (C)<br>• Responsive web interface. (C)<br>• Administrator dashboard. (S)<br>• Parking data management. (S)<br>• Reports and statistics. (C)<br>• RESP API integration. (C)<br>• Secure user authentication. (C) | Fully Achieved (100%) | |
+| Business Goals | • Reduce parking search time.<br>• Minimaze traffic congestion.<br>• Provide real time parking information.<br>• Improve the student experience.<br>• Optimize parking space usage. | Mostly Achieved (95%) | |
+## 1.2. Data Analytics Requirement Validation
+
+| Analytics Feature | Data Used | Insight Generated | Decision Supported |
+| :--- | :--- | :--- | :--- |
+|  |  |  | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+
+## 1.3. Project Requirements
+
+| Requirement Identifier | Requirement Description | Developed (Yes / No) | Sprint | Responsible Team Member |
+| :--- | :--- | :--- | :--- | :--- |
+| FR1 | The Parqueando Ando system could provide users with the ability to create an account by submitting the required registration information. | Yes | Sprint 3 | Alejandro Cifuentes |
+| FR2 | The Parqueando Ando system could provide registered users with the ability to log in using their credentials. | Yes | Sprint 3 | Jerónimo Escobar |
+| FR3 | If a user is logged in, then the Parqueando Ando system could provide the user with the ability to view and update their profile information. | Yes | Sprint 3 | David Zapata |
+| FR5 | The Parqueando Ando system shall display all the university parking lots. | Yes | Sprint 1 | Alejandro Cifuentes |
+| FR6 | The Parqueando Ando system shall display the reported occupancy status (available, limited, or full) for each parking lot, including an explicit message when full. | Yes | Sprint 1 | Alejandro Cifuentes |
+| FR7 | The Parqueando Ando system shall display the occupancy status of each parking lot based on its current availability. | Yes | Sprint 1 | David Zapata |
+| FR8 | The Parqueando Ando system shall display the location of each parking lot on a map. | Yes | Sprint 1 | Jerónimo Escobar |
+| FR9 | The Parqueando Ando system shall recommend a parking lot based on its current availability. | Yes | Sprint 1 | David Zapata |
+| FR10 | The Parqueando Ando system shall display the estimated waiting time for each parking lot. | Yes | Sprint 1 | Nicolas Moreno |
+| FR11 | The Parqueando Ando system should provide users with the ability to search for a parking lot by name. | Yes | Sprint 3 | Nicolas Moreno |
+| FR12 | The Parqueando Ando system should provide users with the ability to filter parking lots based on their availability. | Yes | Sprint 3 | Jerónimo Escobar |
+| FR13 | The Parqueando Ando system could display the historical parking availability information for each parking lot. | Yes | Sprint 4 | David Zapata |
+| FR14 | If the availability status of a selected parking lot changes, then the Parqueando Ando system could notify the user. | Yes | Sprint 3 | David Zapata |
+| FR15 | The Parqueando Ando system COULD adapt its interface and interaction elements to different screen sizes and devices, ensuring that users can easily access parking availability, navigation, and parking-related information without loss of usability or functionality. | Yes | Sprint 3 | Nicolas Moreno |
+| FR16 | If an administrator is logged in, then the Parqueando Ando system should provide the administrator with the ability to monitor parking information through a dashboard. | Yes | Sprint 2 | Nicolas Moreno |
+| FR17 | If an administrator is logged in, then the Parqueando Ando system should provide the administrator with the ability to manage parking lot information. | Yes | Sprint 2 | Nicolas Moreno |
+| FR18 | The Parqueando Ando system could generate reports and statistics about parking lot occupancy. | Yes | Sprint 3 | David Zapata |
+| FR19 | The Parqueando Ando system could import parking availability information from an external REST API. | Yes | Sprint 4 | Jerónimo Escobar |
+| FR20 | Before granting access to protected features, the Parqueando Ando system could authenticate registered users. | Yes | Sprint 4 | David Zapata |
+| FR21 | The Parqueando Ando system should provide users with the ability to report that a parking space has become available. | Yes | Sprint 2 | Alejandro Cifuentes |
+| FR22 | The Parqueando Ando system should provide users with the ability to report that a parking space has become occupied. | Yes | Sprint 2 | Alejandro Cifuentes |
+| FR23 | The Parqueando Ando system could provide users with the ability to bookmark their preferred parking lots. | Yes | Sprint 3 | Nicolas Moreno |
+| FR24 | The Parqueando Ando system shall display the date and time of the latest update for each parking lot. | Yes | Sprint 4 | Alejandro Cifuentes |
+| FR25 | The Parqueando Ando system should provide users with the ability to refresh the parking availability information manually. | Yes | Sprint 3 | Nicolas Moreno |
+| FR26 | The Parqueando Ando system could display the total parking capacity of each parking lot. | Yes | Sprint 2 | Nicolas Moreno |
+| FR27 | The Parqueando Ando system should provide users with the ability to view detailed information about a selected parking lot. | Yes | Sprint 2 | David Zapata |
+| FR28 | The Parqueando Ando system shall display a message when no parking spaces are available in a parking lot. | Yes | Sprint 1 | Jerónimo Escobar |
+| FR29 | The Parqueando Ando system could display the parking rules and restrictions for each parking lot. | Yes | Sprint 3 | Alejandro Cifuentes |
+| FR30 | The Parqueando Ando system could provide users with the ability to report incorrect parking information. | Yes | Sprint 2 | Jerónimo Escobar |
+| FR31 | The Parqueando Ando system could store the history of parking reports submitted by users. | Yes | Sprint 4 | Alejandro Cifuentes |
+| FR32 | The Parqueando Ando system should provide administrators with the ability to remove invalid parking reports. | Yes | Sprint 2 | Jerónimo Escobar |
+| FR33 | The Parqueando Ando system could provide users with the ability to view parking lot occupancy statistics. | Yes | Sprint 4 | Jerónimo Escobar |
+| FR34 | The Parqueando Ando system shall validate the information submitted in a parking availability report before updating the parking status. | Yes | Sprint 2 | David Zapata |
+| FR35 | The Parqueando Ando system could provide users with the ability to view general information about the university parking facilities. | Yes | Sprint 3 | Jerónimo Escobar |
+| FR36 | The Parqueando Ando system should provide users with the ability to contact the administrator through the web application. | Yes | Sprint 3 | Alejandro Cifuentes |
+| FR37 | The Parqueando Ando system SHOULD provide quick access links to external transportation and carpooling services, allowing users to open platforms such as Uber, DiDi, InDrive, or carpoolservices when parking is unavailable. | Yes | Sprint 1 | Nicolas Moreno |
+| FR38 | Develop a web scraping module to retrieve information from the Metro de Medellín website and display the current line status, service schedules, and relevant news or service updates to users within the application. | Yes | Sprint 2 | Nicolas Moreno |
+| FR39 | The Parqueando Ando system should ensure that all implemented functionalities work correctly together by identifying and correcting integration errors, validating data consistency, and maintaining the expected behavior across the application. | Yes | Sprint 4 | Nicolas Moreno |
+| FR40 | The Parqueando Ando system should record relevant administrative actions, including parking lot information updates, parking report validation, and deletion of invalid reports. | Yes | Sprint 4 | Nicolas Moreno |
+| DEP-01 | The Parqueando Ando system shall be deployed on Amazon Web Services (AWS) to provide users with secure access to the web application through the internet. Objective: Deploy the Django application to a production environment, ensuring secure configuration, persistent data storage, and the correct operation of all implemented functionalities. | Yes | Sprint 4 | Nicolas Moreno |
+## 1.4. Deployment Validation
+
+# 2. System design
+
+## 2.1. Deployment View
+
+## 2.2. Implementation View
+
+## 2.3. Data Model
+
+# 3. Usability analysis
+
+| Usability Issue | Severity (High / Medium / Low) | Improvement implemented |
+| :--- | :--- | :--- |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+
+# 5. Executive Project Infographic
+
+# 6. Limitations and Future Work
+
+### 1. Technical Limitations
+* **Polling-Based Real-Time Updates instead of WebSockets:** Currently, the frontend refreshes parking availability every 30 seconds using HTTP polling /api/lots/. While effective for moderate traffic, scaling to thousands of concurrent campus users could increase server load compared to a bidirectional protocol like WebSockets (Django Channels).
+* **Fragility of External Web Scraping (FR38):** The Metro de Medellín status module relies on headless browser scraping (Playwright/BeautifulSoup). Any structural or CSS changes made to the official Metro website could break the parser and require manual code maintenance, as there is no official public API available.
+* **SQLite Database in Single-Instance Setup:** Relying on SQLite limits high-concurrency write operations when multiple users submit occupancy reports simultaneously during peak hours, requiring a migration to PostgreSQL for high-demand production environments.
+
+### 2. Functional Limitations
+* **Dependence on Crowdsourced User Reports:** Parking occupancy accuracy relies heavily on community participation (users manually reporting when they park or leave) and administrative validation. If users forget to report their departure, the displayed availability may temporarily diverge from actual physical occupancy.
+* **Lack of Direct Hardware Integration (IoT / LPR Barriers):** The system is not connected to EAFIT's physical access control barriers, license plate recognition (LPR) cameras, or ground sensors, meaning occupancy is tracked at the lot level or manual spot level rather than automated sensor detection.
+* **In-App Notifications Only:** Availability alerts (FR14) currently work while the user has the web application open, lacking native mobile push notifications or email alerts when the browser is closed.
+
+### 3. Features Planned but Not Completed
+* **100% of Product Backlog Functional Requirements Completed:** All functional requirements defined in the official Product Backlog were implemented. However, a couple of extended integrations within those requirements were scoped down to local/in-app implementations due to external constraints:
+  * **External Email / Push Delivery for Notifications (FR14 & FR36):** While in-app availability notifications and the administrator contact management panel were fully built inside the platform, external SMTP email delivery and mobile push alerts were not connected to an external mail/push provider.
+  * **Live Campus Sensor Feed for the REST API (FR19):** The REST API integration module was implemented to import and process external availability payloads, but connecting it to a live university hardware feed was not possible since EAFIT's physical parking barriers do not expose a public endpoint.
+
+### 4. Future Enhancements
+* **IoT & Camera Vision Integration:** Connecting the REST API (FR19) to physical entry/exit barrier counters or computer-vision cameras in each parking lot to automate space counting with 100% accuracy without requiring manual user reports.
+* **Predictive Occupancy with Machine Learning:** Utilizing the stored historical availability data (FR13) and report logs (FR31) to train a predictive model that forecasts parking lot occupancy by day of the week, class schedules, and peak hours.
+* **Progressive Web App (PWA) & Native Push Notifications:** Converting the responsive web interface into an installable PWA with Web Push API support so commuters receive instant alerts on their phones before arriving on campus.
+* **Digital Parking Payment & Plate Restriction Alerts:** Allowing users to register their vehicle license plate in their profile (FR3) to receive automatic alerts on days they have *Pico y Placa* restrictions on campus (FR29).
