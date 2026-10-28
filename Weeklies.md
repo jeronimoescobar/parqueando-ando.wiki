@@ -101,4 +101,5 @@
 ## Weekly 14 - 26 oct 2026
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 | ------- | --------------------------- | --------------------- | --------------------- |
+| Jeronimo Escobar | Made progress on implementing the functional requirements for the final sprint, working closely with the team to develop and integrate the assigned features. | None. | Complete the implementation of the functional requirements for the final sprint and prepare the web application for deployment on AWS. |
 | Nicolas Moreno | Added new requirements to the backlog and planned final sprint tasks. | No major blockers; defining useful new requirements was the main challenge. | Develop assigned features, fix bugs, improve integration, test the application, and prepare for AWS deployment.
