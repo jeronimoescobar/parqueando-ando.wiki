@@ -417,6 +417,14 @@ https://youtu.be/cLq--h6p38w
 
 ## 2.2. Implementation View
 
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/ccf993cb-764d-4fdd-bcc5-cde72e2eef3b"_blank">
+    <img src="https://github.com/user-attachments/assets/ccf993cb-764d-4fdd-bcc5-cde72e2eef3b" alt="Diagrama de Componentes" width="100%" />
+  </a>
+  <br>
+  
+</p>
+
 ## 2.3. Data Model
 
 # 3. Usability analysis
