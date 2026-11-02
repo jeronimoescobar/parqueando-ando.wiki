@@ -103,3 +103,8 @@
 | ------- | --------------------------- | --------------------- | --------------------- |
 | Jeronimo Escobar | Made progress on implementing the functional requirements for the final sprint, working closely with the team to develop and integrate the assigned features. | None. | Complete the implementation of the functional requirements for the final sprint and prepare the web application for deployment on AWS. |
 | Nicolas Moreno | Added new requirements to the backlog and planned final sprint tasks. | No major blockers; defining useful new requirements was the main challenge. | Develop assigned features, fix bugs, improve integration, test the application, and prepare for AWS deployment.
+
+## Weekly 15 - 1 nov 2026
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+| ------- | --------------------------- | --------------------- | --------------------- |
+|Alejandro Cifuentes|Successfully implemented and tested my assigned Sprint 4 requirements: FR24 (displaying the last user report timestamp next to the wait time in Colombian local time) and FR31 (user parking reports history in a dedicated view).|None. Minor challenges with timezone conversion|Conduct the Sprint 4 review and demonstration with the team|
