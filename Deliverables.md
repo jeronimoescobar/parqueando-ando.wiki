@@ -431,11 +431,11 @@ https://youtu.be/cLq--h6p38w
 
 | Usability Issue | Severity (High / Medium / Low) | Improvement implemented |
 | :--- | :--- | :--- |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+|Full page reload upon submitting parking reports: Submitting a spot report triggered a conventional POST-redirect-GET cycle, causing users to lose their scroll position and interactive map view. |High | Refactored reporting views to use asynchronous fetch requests with JSON responses and instant DOM reactivity, accompanied by non-intrusive floating toast notifications without refreshing the page.|
+| Mobile viewport clipping on parking spot layout maps: On small smartphone screens, interactive lot spot layouts overflowed horizontally, hindering one-handed interaction.| High|e-engineered layout rendering using responsive CSS Grid/Flexbox with percentage-based coordinate mapping (pos_x, pos_y) ensuring adaptive scaling across all screen sizes (FR15) |
+|Accidental duplicate report submissions (Spam / Double-clicking): Rapid clicking by impatient users sent multiple counter increments/decrements in quick succession. |Medium |Implemented a 3-minute session cooldown check (check_report_allowed) with defensive HTTP 429 rate-limiting, and added instant button state disabling upon submission. |
+|Color-only occupancy indicators for colorblind accessibility: Initial status indicators relied heavily on green/yellow/red badges without explicit text descriptions for high-contrast environments. |Low |Added explicit text badges ("Disponible", "Limitado", "Lleno"), percentage counters, and WCAG AA compliant contrast ratios across cards and detail views. |
+|Unclear mandatory fields and missing validation feedback on forms: Registration and administrator contact forms lacked visual indicators for required fields (*) and input constraints (length limits, email formatting), causing unexpected submission errors. |Medium |Added explicit red asterisks (*) for mandatory fields, client-side HTML5 input validation attributes, and inline error feedback that preserves form data upon failed attempts. |
 
 # 5. Executive Project Infographic
 
