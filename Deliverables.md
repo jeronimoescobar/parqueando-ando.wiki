@@ -139,7 +139,7 @@ The interface shall use readable typography, sufficient color contrast, descript
 ## 2. Software Requirements
 
 ### 2.1 Functional Requirements
-<img width="2700" height="1635" alt="deployment_view_sprint4" src="https://github.com/user-attachments/assets/bc389516-502e-473b-8704-8818585b1955" />
+
 
 Description: The application runs on one server in AWS and users reach it through the domain parqueandoando.duckdns.org using HTTPS. The server runs Python 3.12 with Django and has four apps: core (lots, map, search, favorites, history, statistics), reports (user reports), administration (dashboard and report moderation) and accounts (register, login and profile). In production mode the app needs a secret key and the allowed hosts, forces HTTPS and uses secure cookies. The data is saved in a SQLite database and the lot plan images in the media folder. The server connects to two external services: the Metro de Medellín website (web scraping) and an external parking REST API (FR19). The browser loads Bootstrap, Bootstrap Icons, Leaflet, Google Fonts and the OpenStreetMap map tiles by itself, and also opens the Uber, DiDi and InDrive links.
 
@@ -427,7 +427,9 @@ On top of this data, the project includes several analytics features. A public O
 
 ## 2.1. Deployment View
 
-<img width="2700" height="1635" alt="deployment_view_sprint4" src="https://github.com/user-attachments/assets/00e5d113-cce8-415e-b8b1-aa0d6e6a9630" />
+<img width="1800" height="1065" alt="deployment_view_sprint4_v2" src="https://github.com/user-attachments/assets/3175c870-47b9-4158-a69f-3d04fe50185e" />
+
+Description: The application runs on one server in AWS and users reach it through the domain parqueandoando.duckdns.org using HTTPS. The server runs Python 3.12 with Django and has four apps: core (lots, map, search, favorites, history, statistics), reports (user reports), administration (dashboard and report moderation) and accounts (register, login and profile). In production mode the app needs a secret key and the allowed hosts, forces HTTPS and uses secure cookies. The data is saved in a SQLite database and the lot plan images in the media folder. The server connects to two external services: the Metro de Medellín website (web scraping) and an external parking REST API (FR19). The browser loads Bootstrap, Bootstrap Icons, Leaflet, Google Fonts and the OpenStreetMap map tiles by itself, and also opens the Uber, DiDi and InDrive links.
 
 ## 2.2. Implementation View
 
