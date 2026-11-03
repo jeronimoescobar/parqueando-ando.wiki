@@ -448,7 +448,8 @@ On top of this data, the project includes several analytics features. A public O
 
 # 5. Executive Project Infographic
 
-Parqueando_Ando_Executive_Infographic.pdf
+<img width="2480" height="3508" alt="image" src="https://github.com/user-attachments/assets/5b233700-487c-4cac-a4e5-e368914aea38" />
+
 
 # 6. Limitations and Future Work
 
