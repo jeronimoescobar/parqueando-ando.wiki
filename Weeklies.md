@@ -108,3 +108,4 @@
 | Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 | ------- | --------------------------- | --------------------- | --------------------- |
 |Alejandro Cifuentes|Successfully implemented and tested my assigned Sprint 4 requirements: FR24 (displaying the last user report timestamp next to the wait time in Colombian local time) and FR31 (user parking reports history in a dedicated view).|None. Minor challenges with timezone conversion|Conduct the Sprint 4 review and demonstration with the team|
+| Jeronimo Escobar | Completed the implementation of all assigned functional requirements for the final sprint and contributed to preparing and delivering the template for this sprint. | None. | Conduct the final review of all requirements for the last sprint and prepare for and deliver the project presentation and defense with the team. |
