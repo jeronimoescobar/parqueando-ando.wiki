@@ -354,7 +354,16 @@ https://youtu.be/cLq--h6p38w
 | Needs | • Real-time information about parking availability.<br>• A quick and easy way to find available parking lots.<br>• To save time searching for parking.<br>• To avoid arriving late to class because of parking difficulties. | Fully Achieved (100%) | |
 | Product | • User registration. (C)<br>• User login. (C)<br>• User profile. (C)<br>• Parking lot list. (M)<br>• Real time parking availability. (M)<br>• Available parking spaces. (M)<br>• Parking occupancy status. (M)<br>• Parking lot map. (M)<br>• Recommended parking lot. (S)<br>• Estimated waiting time. (M)<br>• Search parking lots. (S)<br>• Filter parking lots. (S)<br>• Parking availability history. (C)<br>• Notifications and alerts. (C)<br>• Responsive web interface. (C)<br>• Administrator dashboard. (S)<br>• Parking data management. (S)<br>• Reports and statistics. (C)<br>• RESP API integration. (C)<br>• Secure user authentication. (C) | Fully Achieved (100%) | |
 | Business Goals | • Reduce parking search time.<br>• Minimaze traffic congestion.<br>• Provide real time parking information.<br>• Improve the student experience.<br>• Optimize parking space usage. | Mostly Achieved (95%) | |
+
 ## 1.2. Data Analytics Requirement Validation
+
+Parqueando Ando turns the occupancy data it collects into information that helps both drivers and administrators make decisions. The system has three data sources:
+
+the occupancy counters of each parking lot (by vehicle type: cars, motorcycles and reduced-mobility spaces), updated by user reports and by an external REST API;
+the reports submitted by users (arrivals, departures and incorrect information), with their type, status and timestamp;
+a history of availability snapshots, recorded automatically every time the occupancy of a lot changes.
+
+On top of this data, the project includes several analytics features. A public Occupancy Statistics page shows campus-wide and per-lot occupancy, the most and least occupied lots, occupancy by space type and the arrivals and departures of the last 24 hours, and it refreshes automatically every 30 seconds. An Availability History page shows how occupancy evolved over the last 24 hours, 7 days or 30 days, including the average, peak and lowest occupancy, and the average occupancy by hour of the day to identify peak hours. For administrators, a Reports and Statistics dashboard summarizes user reports by status, type, parking lot and date range. These analyses also feed decision-support features: the recommendation of the lot with the most availability and the estimated waiting time. All of them work on validated data: invalid reports are excluded, and imported values are checked against each lot’s capacity.
 
 | Analytics Feature | Data Used | Insight Generated | Decision Supported |
 | :--- | :--- | :--- | :--- |
