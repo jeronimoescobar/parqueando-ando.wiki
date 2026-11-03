@@ -448,6 +448,8 @@ On top of this data, the project includes several analytics features. A public O
 
 # 5. Executive Project Infographic
 
+Parqueando_Ando_Executive_Infographic.pdf
+
 # 6. Limitations and Future Work
 
 ### 1. Technical Limitations
