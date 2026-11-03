@@ -443,6 +443,13 @@ Description: The application runs on one server in AWS and users reach it throug
 
 ## 2.3. Data Model
 
+
+<img width="2518" height="1985" alt="data_model_sprint4_v2" src="https://github.com/user-attachments/assets/03129ee8-f509-4f23-9770-a9e7f04a7a82" />
+
+Description: The data model has ten tables in four Django apps. User is the Django user and administrators are users with is_staff. In core we have ParkingLot (capacity and occupancy by vehicle type, location and plan image), ParkingSpot (each spot on the plan), ParkingLotNotice (notices from the administrator), ParkingRule (rules of the lot), FavoriteParkingLot (bookmarks) and ParkingNotificationSubscription (availability alerts). In reports we have ParkingReport (available, occupied or incorrect information, with status pending, valid or invalid) and in administration we have ContactMessage. New in Sprint 4: AvailabilitySnapshot (FR13), which saves the occupied spaces and the date every time the occupancy of a lot changes, and is used for the history page. One user can have many reports, messages, favorites and subscriptions, and one parking lot can have many spots, notices, rules, reports, favorites, subscriptions and snapshots.
+
+
+
 # 3. Usability analysis
 
 | Usability Issue | Severity (High / Medium / Low) | Improvement implemented |
