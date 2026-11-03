@@ -65,6 +65,14 @@ The app is designed specifically for the Universidad EAFIT campus and does not n
 
 ### 1.2 Product Functions
 
+Parqueando Ando turns the occupancy data it collects into information that helps both drivers and administrators make decisions. The system has three data sources:
+
+the occupancy counters of each parking lot (by vehicle type: cars, motorcycles and reduced-mobility spaces), updated by user reports and by an external REST API;
+the reports submitted by users (arrivals, departures and incorrect information), with their type, status and timestamp;
+a history of availability snapshots, recorded automatically every time the occupancy of a lot changes.
+
+On top of this data, the project includes several analytics features. A public Occupancy Statistics page shows campus-wide and per-lot occupancy, the most and least occupied lots, occupancy by space type and the arrivals and departures of the last 24 hours, and it refreshes automatically every 30 seconds. An Availability History page shows how occupancy evolved over the last 24 hours, 7 days or 30 days, including the average, peak and lowest occupancy, and the average occupancy by hour of the day to identify peak hours. For administrators, a Reports and Statistics dashboard summarizes user reports by status, type, parking lot and date range. These analyses also feed decision-support features: the recommendation of the lot with the most availability and the estimated waiting time. All of them work on validated data: invalid reports are excluded, and imported values are checked against each lot’s capacity.
+
 **Display university parking lots:** 
 
 The Parqueando Ando system shall display all the university parking lots.
