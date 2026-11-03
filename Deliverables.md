@@ -441,6 +441,9 @@ Description: The application runs on one server in AWS and users reach it throug
   
 </p>
 
+
+Description: The Component Diagram illustrates the high-level modular architecture of Parqueando-Ando by structuring its 37 functional requirements across four cohesive components: CORE, which centralizes campus mapping, real-time availability, waiting time estimation, search, and parking rules; ACCOUNTS, which acts as the central identity provider managing user registration, authentication, security controls, and profiles; REPORTS, which handles crowdsourced spot reporting and personal report history; and ADMINISTRATION, which provides administrative dashboards, lot data management, report validation, and audit logging. The dashed connector lines explicitly depict the <<requires login>> architectural dependency, highlighting that protected operations across the system strictly rely on the central authentication service (FR2: User login) to ensure security, traceability, and session integrity.
+
 ## 2.3. Data Model
 
 
