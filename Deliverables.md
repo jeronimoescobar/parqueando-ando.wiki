@@ -427,6 +427,8 @@ On top of this data, the project includes several analytics features. A public O
 
 ## 2.1. Deployment View
 
+<img width="2700" height="1635" alt="deployment_view_sprint4" src="https://github.com/user-attachments/assets/00e5d113-cce8-415e-b8b1-aa0d6e6a9630" />
+
 ## 2.2. Implementation View
 
 <p align="center">
