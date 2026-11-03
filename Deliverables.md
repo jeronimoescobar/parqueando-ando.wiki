@@ -367,12 +367,12 @@ On top of this data, the project includes several analytics features. A public O
 
 | Analytics Feature | Data Used | Insight Generated | Decision Supported |
 | :--- | :--- | :--- | :--- |
-|  |  |  | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
+| Occupancy Statistics page (FR33) | Current occupancy and capacity of each lot by space type; user arrival/departure reports from the last 24 hours | Campus-wide occupancy, most and least occupied lots, which space type (cars, motorcycles, reduced mobility) runs out first, and which lots have the most movement | Drivers choose which lot to go to; administrators detect which space type is in short supply |
+| Availability History (FR13) | Availability snapshots recorded on every occupancy change (24 h / 7 days / 30 days) | Average, peak and lowest occupancy per lot, and average occupancy by hour of the day (peak hours) | Drivers plan what time to arrive; administrators plan staff and temporary closures during peak hours |
+| Reports and Statistics dashboard (FR18) | User reports by status (pending, valid, invalid), type, parking lot and date range | Volume of reports per lot and type, and the share of invalid reports | Administrators prioritize report validation and identify lots where the displayed information is often wrong |
+| Parking lot recommendation (FR9) | Real-time occupancy ratio of each lot | The lot with the highest proportional availability at that moment | Which lot a driver should go to right now |
+| Estimated waiting time (FR10) | Occupancy percentage of each lot and the average time a vehicle takes to enter | Expected waiting time (none, ~12 min, ~24 min) | Whether to go to the lot now, choose another lot or use alternative transportation (FR37) |
+| External availability import (FR19) | Occupancy data from an external REST API (e.g. entry gates or sensors), validated before saving | Occupancy figures that do not depend only on users reporting, which feed the history and statistics above | Keeping the availability shown to users and the analytics accurate without manual updates |
 
 ## 1.3. Project Requirements
 
